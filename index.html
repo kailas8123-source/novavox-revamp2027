@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVAVOX — Film production &amp; creative studio, Kerala</title>
+<meta name="description" content="Kerala production house serving brands across India with 4K commercials, hybrid AI and VFX films, brand strategy, photography, websites and performance marketing.">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="icon" href="mark.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap">
+</head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .035 0 0 0 0 .035 0 0 0 0 .035 -1.38 0 0 1.13 0"/></filter></svg>
+<main><div id="stage" aria-label="NOVAVOX services">
+<header><button class="mark" onclick="go(0)" aria-label="NOVAVOX home"><img src="mark.webp" alt="NOVAVOX"></button><button onclick="menu.showModal()">Services &nbsp; ☰</button><button class="dark" onclick="enquire(index)">Start a project &nbsp; ↗</button></header>
+<div id="track">
+<section><div class="photo"></div><article><small>Production house &nbsp; / &nbsp; Kerala, India</small><h1>Where ideas<br>become cinematic<br><em>realities.</em></h1><p>We make 4K commercials and brand films for clients across India, from our studio in Kerala.</p><div class="actions"><button class="line" onclick="studio.showModal()">Explore production &#8599;</button><button class="replay" onclick="play()">&#9655; Replay intro</button></div></article></section>
+<section><div class="photo"></div><article><small>02 &nbsp; / &nbsp; Moving image</small><h2>Hybrid films<br><em>&amp; VFX.</em></h2><p>We blend live footage with digital sets and visual effects. We also create fully AI-generated commercials, from the first storyboard to the final grade.</p><div class="actions"><button class="line" onclick="enquire(1)">Plan a VFX shot &#8599;</button></div></article></section>
+<section><div class="photo"></div><article><small>03 &nbsp; / &nbsp; Brand strategy</small><h2>Business<br><em>branding.</em></h2><p>We define what your business stands for, then translate that idea into a name, a visual identity, packaging and guidelines your team can use.</p><div class="actions"><button class="line" onclick="enquire(2)">Discuss your brand &#8599;</button></div></article></section>
+<section><div class="photo"></div><article><small>04 &nbsp; / &nbsp; Campaigns</small><h2>Performance<br><em>marketing.</em></h2><p>We plan Google and Meta campaigns, test creative variations and track which messages turn attention into enquiries and sales.</p><div class="actions"><button class="line" onclick="enquire(3)">Plan a campaign &#8599;</button></div></article></section>
+<section><div class="photo"></div><article><small>05 &nbsp; / &nbsp; Digital studio</small><h2>Websites<br><em>&amp; support.</em></h2><p>We design mobile-first websites and Shopify stores. After launch, we handle updates, integrations and ongoing technical support.</p><div class="actions"><button class="line" onclick="enquire(4)">Discuss a website &#8599;</button></div></article></section>
+<section><div class="photo"></div><article><small>06 &nbsp; / &nbsp; Photography</small><h2>Campaign<br><em>photography.</em></h2><p>From casting and styling to studio lighting and retouching, we produce portraits, product stills and editorial campaigns.</p><div class="actions"><button class="line" onclick="enquire(5)">Book a shoot &#8599;</button></div></article></section>
+</div>
+<video id="rig" muted playsinline preload="none" aria-hidden="true"></video>
+<footer><div><small id="count">01 / 06</small><strong id="chapter">Film production</strong></div><nav aria-label="Choose a service"></nav><button id="prev" aria-label="Previous service" onclick="go(index-1)">←</button><button id="next" aria-label="Next service" onclick="index===5?enquire(5):go(index+1)">→</button></footer>
+<div id="intro" hidden><img src="logo.webp" alt="NOVAVOX. Where ideas become cinematic realities."><button onclick="stopIntro()">Skip intro ↗</button></div>
+</div></main>
+<dialog id="studio" aria-label="Film production"><form method="dialog"><button class="close" aria-label="Close">&#215;</button></form><small>01 &nbsp; / &nbsp; Film production</small><img src="set.webp" alt="Cinematographer on a studio set" loading="lazy"><h3>From script to screen.</h3><p>Tell us about your product and audience. We develop the script, cast the talent and plan the shoot. Our team handles the 4K edit, colour grade and sound mix, with separate cuts for television and social media.</p><button class="dark" onclick="studio.close();enquire(0)">Plan a shoot &#8599;</button></dialog><dialog id="menu"><form method="dialog"><button class="close" aria-label="Close">×</button></form><small>Our services</small></dialog>
+
+<div id="ending" hidden>
+<div id="contact" role="region" aria-labelledby="contactTitle" tabindex="-1">
+<div class="introCopy"><small>07 &nbsp; / &nbsp; Contact</small>
+<h2 id="contactTitle">Start a<br><em>project.</em></h2>
+<p>Tell us what you want to make, who it&rsquo;s for and when you need it.</p>
+<a href="mailto:novavoxofficial@gmail.com">novavoxofficial@gmail.com &#8599;</a>
+<p class="location">Kerala, India &nbsp; &middot; &nbsp; Working across India</p></div>
+<form id="brief">
+<label>Your name<input id="clientName" name="name" autocomplete="name" required maxlength="90"></label>
+<label>Email address<input id="clientEmail" name="email" type="email" required autocomplete="email" maxlength="160"></label>
+<label>Phone (optional)<input id="phone" type="tel" autocomplete="tel" maxlength="32"></label>
+<label>Service<select id="service"></select></label>
+<label class="full">Project brief<textarea required id="notes" rows="3" maxlength="1200" placeholder="Your idea, timeline and budget"></textarea></label>
+<div class="full sendRow"><button type="submit" class="dark">Prepare email &nbsp; &#8599;</button><button type="button" id="copyBrief">Copy brief</button><button type="button" id="download">Save brief &#8595;</button></div>
+<div class="full" role="status" id="notice">Your email app will open a draft. Review it and press Send.</div>
+<textarea class="full" hidden readonly id="fallback" aria-label="Copy your brief"></textarea></form></div>
+<div id="endbar" role="contentinfo"><img src="mark.webp" alt="NOVAVOX"><span>&copy; 2026 NOVAVOX</span><button id="toTop">Back to top &nbsp; &#8593;</button></div>
+</div>
+<script src="rig.js"></script><script src="main.js"></script></body></html>
